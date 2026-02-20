@@ -36,13 +36,14 @@
             <uses-feature android:name="android.hardware.nfc" android:required="false"/>
         </config-file>
 
-        <edit-config file="AndroidManifest.xml"
-                 mode="merge"
-                 target="/manifest/application/activity">
-        <activity android:launchMode="singleTop" />
-            
-    </edit-config>
-
+        <edit-config
+            file="AndroidManifest.xml"
+            mode="merge"
+            target="/manifest/application/activity[@android:name='pt.emfa.plusdev.MCAMobile.MainActivity']"
+            xmlns:android="http://schemas.android.com/apk/res/android">
+            <activity android:launchMode="singleTop" />
+        </edit-config>
+        
     </platform>
 
     <platform name="wp8">
