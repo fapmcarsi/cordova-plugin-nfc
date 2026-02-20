@@ -44,9 +44,9 @@
                       or @android:name='pt.emfa.plusdev.mcamobile.MainActivity'
                       or @android:name='.MainActivity'
                       or @android:name='MainActivity'
-                    ]"
+                    ]/@android:launchMode"
             xmlns:android="http://schemas.android.com/apk/res/android">
-        <activity android:launchMode="singleTop" />
+        <string>singleTop</string>
         </edit-config>
         
     </platform>
