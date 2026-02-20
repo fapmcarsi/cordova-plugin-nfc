@@ -39,9 +39,14 @@
         <edit-config
             file="AndroidManifest.xml"
             mode="merge"
-            target="/manifest/application/activity[@android:name='pt.emfa.plusdev.MCAMobile.MainActivity']"
+            target="/manifest/application/activity[
+                      @android:name='pt.emfa.plusdev.MCAMobile.MainActivity'
+                      or @android:name='pt.emfa.plusdev.mcamobile.MainActivity'
+                      or @android:name='.MainActivity'
+                      or @android:name='MainActivity'
+                    ]"
             xmlns:android="http://schemas.android.com/apk/res/android">
-            <activity android:launchMode="singleTop" />
+        <activity android:launchMode="singleTop" />
         </edit-config>
         
     </platform>
